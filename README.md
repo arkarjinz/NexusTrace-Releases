@@ -4,7 +4,7 @@ Find the failed call behind a successful request. NexusTrace reads OpenTelemetry
 
 **[Download v1.15.0-beta.1](https://github.com/arkarjinz/NexusTrace-Releases/releases/tag/v1.15.0-beta.1)** · Free evaluation for everyone, including schools and companies. No production use or redistribution. Share the release link with other testers.
 
-**[Usage guide · Trace your own services](USAGE.md)** · [Save a copy for offline use](https://raw.githubusercontent.com/arkarjinz/NexusTrace-Releases/main/USAGE.md)
+**[Usage guide · Trace your own services](USAGE.md)** · [Save a copy for offline use](https://github.com/arkarjinz/NexusTrace-Releases/releases/download/v1.15.0-beta.1/USAGE.md)
 
 [Connect an application](USAGE.md#connect-your-application) · [Try a Python caller](USAGE.md#add-a-python-caller) · [Inspect a request](USAGE.md#inspect-a-request) · [Troubleshoot](USAGE.md#troubleshooting)
 
