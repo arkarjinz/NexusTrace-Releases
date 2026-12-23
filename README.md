@@ -1,8 +1,12 @@
 # NexusTrace
 
-Find the failed call behind a successful request. NexusTrace reads OpenTelemetry traces locally and shows where a failure was observed, which attempts repeated, and how much time each retry added.
+Find the failed call behind a successful request. NexusTrace reads OpenTelemetry traces locally and shows where a failure was observed, which attempts repeated, and how long each retry took.
 
 **[Download v1.15.0-beta.1](https://github.com/arkarjinz/NexusTrace-Releases/releases/tag/v1.15.0-beta.1)** · Free evaluation for everyone, including schools and companies. No production use or redistribution. Share the release link with other testers.
+
+**[Usage guide · Trace your own services](USAGE.md)** · [Save a copy for offline use](https://raw.githubusercontent.com/arkarjinz/NexusTrace-Releases/main/USAGE.md)
+
+[Connect an application](USAGE.md#connect-your-application) · [Try a Python caller](USAGE.md#add-a-python-caller) · [Inspect a request](USAGE.md#inspect-a-request) · [Troubleshoot](USAGE.md#troubleshooting)
 
 ## Choose a download
 
@@ -28,6 +32,8 @@ Extract the whole archive into a new folder, or copy the NexusTrace folder from 
 ```
 
 The synthetic Harbor example includes a 104 ms request. A dependency returned HTTP 503, then a 26 ms retry succeeded after a 50 ms gap. Another trace has no root span. Its outcome stays `UNKNOWN`.
+
+Ready to test your app? [Choose which services to trace](USAGE.md#choose-the-services), then [start a local receiver](USAGE.md#start-a-receiver). All platforms support live monitoring and saved exports. Raw capture requires macOS or Linux.
 
 Open `START-HERE.md` in the package for live monitoring, incident correlation, anomaly detection and rollback. Keep test history separate from existing data. The monitor may rewrite older history on startup.
 
