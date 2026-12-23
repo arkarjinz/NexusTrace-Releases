@@ -1,0 +1,24 @@
+NexusTrace 1.15.0-beta.1
+Free evaluation license
+
+Copyright 2026 arkarjinz
+https://github.com/arkarjinz/NexusTrace-Releases
+
+Anyone, including individuals, schools and companies, may download,
+install and run this version free of charge to evaluate NexusTrace in
+a non-production environment. You may make the local copies needed
+for that evaluation. You may use the included examples and guides
+for the same purpose.
+
+Production use is excluded. This grant does not include permission to
+redistribute, sublicense or sell the software. Please share the official
+GitHub release link. The author retains all other rights in NexusTrace.
+
+These terms apply only to the author's contribution. Third-party
+components retain their own terms and notices in the notices folder.
+Those terms govern those components. This license does not restrict
+rights that applicable law protects.
+
+The beta is provided as is, without warranties to the extent permitted
+by law. It may lose data or report an incorrect diagnosis. Use synthetic
+examples or copies of test data and keep your originals.
